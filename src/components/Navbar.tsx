@@ -49,7 +49,6 @@ export default function Navbar() {
             <Link
               href="#top"
               className="font-display text-[28px] leading-none tracking-[0.12em] text-white"
-              data-cursor-hover
             >
               MI
             </Link>
@@ -76,7 +75,6 @@ export default function Navbar() {
               <Link
                 href={n.href}
                 className="text-white/80 transition-colors hover:text-white"
-                data-cursor-hover
               >
                 {n.label}
               </Link>

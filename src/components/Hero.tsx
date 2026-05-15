@@ -86,7 +86,6 @@ export default function Hero() {
           <Link
             href="#work"
             className="inline-flex items-center gap-2 bg-accent px-6 py-3 font-mono text-[11px] uppercase tracking-[3px] text-[#0a0a0a] transition-opacity hover:opacity-90"
-            data-cursor-hover
           >
             VIEW WORK <span aria-hidden>→</span>
           </Link>
@@ -94,7 +93,6 @@ export default function Hero() {
             href="/MUHAMMAD_IBAD.pdf"
             download="MUHAMMAD_IBAD.pdf"
             className="inline-flex items-center gap-2 border border-white px-6 py-3 font-mono text-[11px] uppercase tracking-[3px] text-white transition-colors hover:border-accent hover:text-accent"
-            data-cursor-hover
           >
             DOWNLOAD CV
           </a>

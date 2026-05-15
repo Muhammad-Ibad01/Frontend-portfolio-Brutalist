@@ -36,7 +36,6 @@ export default function Projects() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-accent underline decoration-accent/40 underline-offset-[3px] transition-colors hover:text-white"
-                  data-cursor-hover
                 >
                   {projectLiveLabel(p.url)}
                 </a>

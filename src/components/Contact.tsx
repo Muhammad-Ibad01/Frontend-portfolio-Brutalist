@@ -105,7 +105,6 @@ export default function Contact() {
                 type="button"
                 onClick={copyMail}
                 className="mt-2 block max-w-full break-words text-left font-mono text-lg text-white transition-colors hover:text-accent md:text-xl"
-                data-cursor-hover
               >
                 {email}
               </button>
@@ -119,7 +118,6 @@ export default function Contact() {
               <a
                 href={`tel:${phoneTel}`}
                 className="mt-2 block font-mono text-lg text-white transition-colors hover:text-accent md:text-xl"
-                data-cursor-hover
               >
                 {phoneDisplay}
               </a>
@@ -137,7 +135,6 @@ export default function Contact() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[3px] text-white/80 transition-colors hover:text-accent"
-                    data-cursor-hover
                   >
                     <span className="text-white">{s.icon}</span>
                     {s.label}
@@ -193,7 +190,6 @@ export default function Contact() {
             <button
               type="submit"
               className="w-full bg-accent py-3 font-mono text-[11px] uppercase tracking-[3px] text-[#0a0a0a] transition-opacity hover:opacity-90"
-              data-cursor-hover
             >
               SEND VIA EMAIL CLIENT
             </button>

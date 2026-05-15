@@ -21,14 +21,7 @@ html {
 body {
   background-color: var(--background);
   color: #fff;
-  cursor: none;
   overflow-x: hidden;
-}
-
-@media (pointer: coarse) {
-  body {
-    cursor: auto;
-  }
 }
 
 a,
@@ -37,18 +30,7 @@ button,
 input,
 textarea,
 select {
-  cursor: none;
-}
-
-@media (pointer: coarse) {
-  a,
-  button,
-  [role="button"],
-  input,
-  textarea,
-  select {
-    cursor: auto;
-  }
+  cursor: pointer;
 }
 
 ::selection {

@@ -104,7 +104,7 @@ export const projects: Project[] = [
     description:
       "Built a complete educational platform with course listings, admission details, and student resources. Focused on usability and accessibility for a global audience.",
     tech: ["HTML", "CSS", "JavaScript", "CMS"],
-    url: "https://www.sterlinguniversity.com",
+    url: "https://www.sterling.edu/",
     image: themed("university", "ibad-sterling"),
     imageAlt: "Graduation caps and higher education platform context",
   },
@@ -117,24 +117,24 @@ export const projects: Project[] = [
     image: themed("design", "ibad-designstallion"),
     imageAlt: "Creative studio and design agency visual storytelling",
   },
-  {
-    title: "Onyx BPO",
-    description:
-      "Designed and developed a corporate BPO website with a strong focus on service presentation and lead generation. Implemented responsive design and SEO best practices.",
-    tech: ["HTML", "CSS", "JavaScript", "CMS"],
-    url: "https://www.onyxbpo.com",
-    image: themed("office", "ibad-onyxbpo"),
-    imageAlt: "Business process outsourcing and corporate service presentation",
-  },
-  {
-    title: "Urdu Inc",
-    description:
-      "Developed a multilingual platform for language services, ensuring smooth navigation and content accessibility across different regions.",
-    tech: ["HTML", "CSS", "JavaScript", "i18n"],
-    url: "https://www.urduinc.com",
-    image: themed("book", "ibad-urduinc"),
-    imageAlt: "Multicultural collaboration and language services platform",
-  },
+  // {
+  //   title: "Onyx BPO",
+  //   description:
+  //     "Designed and developed a corporate BPO website with a strong focus on service presentation and lead generation. Implemented responsive design and SEO best practices.",
+  //   tech: ["HTML", "CSS", "JavaScript", "CMS"],
+  //   url: "https://www.onyxbpo.com",
+  //   image: themed("office", "ibad-onyxbpo"),
+  //   imageAlt: "Business process outsourcing and corporate service presentation",
+  // },
+  // {
+  //   title: "Urdu Inc",
+  //   description:
+  //     "Developed a multilingual platform for language services, ensuring smooth navigation and content accessibility across different regions.",
+  //   tech: ["HTML", "CSS", "JavaScript", "i18n"],
+  //   url: "https://www.urduinc.com",
+  //   image: themed("book", "ibad-urduinc"),
+  //   imageAlt: "Multicultural collaboration and language services platform",
+  // },
   {
     title: "Safeguard Medical HR",
     description:
@@ -144,30 +144,30 @@ export const projects: Project[] = [
     image: themed("hospital", "ibad-safeguard"),
     imageAlt: "Healthcare technology and HR workflow management",
   },
-  {
-    title: "Techfrific",
-    description:
-      "Developed a tech-focused business website with modern UI, responsive design, and optimized performance.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    url: "https://techriffic.com",
-    image: themed("laptop", "ibad-techriffic"),
-    imageAlt: "Developer workspace and modern tech business website",
-  },
-  {
-    title: "Techlane Solution",
-    description:
-      "Designed and developed a corporate IT solutions website with clear service structure and modern UI components.",
-    tech: ["HTML", "CSS", "JavaScript", "CMS"],
-    url: "https://www.techlanesolutions.com",
-    image: themed("technology", "ibad-techlane"),
-    imageAlt: "IT solutions team and corporate technology services",
-  },
+  // {
+  //   title: "Techfrific",
+  //   description:
+  //     "Developed a tech-focused business website with modern UI, responsive design, and optimized performance.",
+  //   tech: ["HTML", "CSS", "JavaScript"],
+  //   url: "https://techriffic.com",
+  //   image: themed("laptop", "ibad-techriffic"),
+  //   imageAlt: "Developer workspace and modern tech business website",
+  // },
+  // {
+  //   title: "Techlane Solution",
+  //   description:
+  //     "Designed and developed a corporate IT solutions website with clear service structure and modern UI components.",
+  //   tech: ["HTML", "CSS", "JavaScript", "CMS"],
+  //   url: "https://www.techlanesolutions.com",
+  //   image: themed("technology", "ibad-techlane"),
+  //   imageAlt: "IT solutions team and corporate technology services",
+  // },
   {
     title: "Ingenico Tribe",
     description:
       "Developed a fintech-oriented platform focusing on community engagement and structured content delivery.",
     tech: ["React", "JavaScript", "REST API"],
-    url: "https://www.ingenico.com",
+    url: "https://www.ingenicotribe.com/",
     image: themed("bank", "ibad-ingenico"),
     imageAlt: "Fintech payments and community-oriented digital platform",
   },

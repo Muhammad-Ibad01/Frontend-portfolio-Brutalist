@@ -65,7 +65,6 @@ export default function ProjectCard({ project, index }: Props) {
             target="_blank"
             rel="noopener noreferrer"
             className="block font-mono text-sm text-white underline decoration-accent decoration-2 underline-offset-4 transition-colors hover:text-accent"
-            data-cursor-hover
           >
             {projectLiveLabel(project.url)}
           </a>
@@ -74,7 +73,6 @@ export default function ProjectCard({ project, index }: Props) {
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex w-full items-center justify-center gap-2 bg-accent px-4 py-3 font-mono text-[11px] uppercase tracking-[3px] text-[#0a0a0a] transition-opacity hover:opacity-90"
-            data-cursor-hover
           >
             Open live site <span aria-hidden>→</span>
           </a>
